@@ -7,11 +7,11 @@
 
 *Huzurlu, reklamsız ve %100 çevrimdışı çalışan modern manevi yol arkadaşınız.*
 
-🇬🇧 [**English**](./README.md) · 🇹🇷 **Türkçe**
+[**English**](./README.md) · **Türkçe**
 
 <br/>
 
-<a href="https://github.com/strangerforge/Niyaz/releases/latest"><img src="https://img.shields.io/github/v/release/strangerforge/Niyaz?style=for-the-badge&color=1B6B4A&label=S%C3%BCr%C3%BCm" alt="Son Sürüm" /></a>&nbsp;<img src="https://img.shields.io/badge/Platform-Android%20%7C%20iOS%20%7C%20Web-24292e?style=for-the-badge" alt="Platform" />&nbsp;<img src="https://img.shields.io/badge/Gizlilik-S%C4%B1f%C4%B1r%20Reklam%20%E2%80%A2%20%C3%87evrimd%C4%B1%C5%9F%C4%B1-10B981?style=for-the-badge" alt="Sıfır Reklam" />&nbsp;<a href="https://github.com/strangerforge"><img src="https://img.shields.io/badge/Geli%C5%9Ftirici-@strangerforge-181717?style=for-the-badge&logo=github&logoColor=white" alt="Geliştirici" /></a>
+<a href="https://github.com/strangerforge/Niyaz/releases/latest"><img src="https://img.shields.io/github/v/release/strangerforge/Niyaz?style=for-the-badge&color=1B6B4A&label=S%C3%BCr%C3%BCm" alt="Son Sürüm" /></a>&nbsp;<img src="https://img.shields.io/badge/Platform-Android%20%7C%20iOS%20%7C%20Web-24292e?style=for-the-badge" alt="Platform" />&nbsp;<img src="https://img.shields.io/badge/Gizlilik-S%C4%B1f%C4%B1r%20Reklam%20%E2%80%A2%20%C3%87evrimd%C4%B1%C5%9F%C4%B1-10B981?style=for-the-badge" alt="Sıfır Reklam" />
 
 <br/><br/>
 
