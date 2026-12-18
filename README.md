@@ -7,11 +7,11 @@
 
 *A serene, ad-free, 100% offline-capable Islamic companion for Android, iOS, and Web.*
 
-🇬🇧 **English** · 🇹🇷 [**Türkçe**](./README.tr.md)
+**English** · [**Türkçe**](./README.tr.md)
 
 <br/>
 
-<a href="https://github.com/strangerforge/Niyaz/releases/latest"><img src="https://img.shields.io/github/v/release/strangerforge/Niyaz?style=for-the-badge&color=1B6B4A&label=Release" alt="Latest Release" /></a>&nbsp;<img src="https://img.shields.io/badge/Platform-Android%20%7C%20iOS%20%7C%20Web-24292e?style=for-the-badge" alt="Platform" />&nbsp;<img src="https://img.shields.io/badge/Privacy-Zero%20Ads%20%E2%80%A2%20Offline--First-10B981?style=for-the-badge" alt="Zero Ads" />&nbsp;<a href="https://github.com/strangerforge"><img src="https://img.shields.io/badge/Creator-@strangerforge-181717?style=for-the-badge&logo=github&logoColor=white" alt="Creator" /></a>
+<a href="https://github.com/strangerforge/Niyaz/releases/latest"><img src="https://img.shields.io/github/v/release/strangerforge/Niyaz?style=for-the-badge&color=1B6B4A&label=Release" alt="Latest Release" /></a>&nbsp;<img src="https://img.shields.io/badge/Platform-Android%20%7C%20iOS%20%7C%20Web-24292e?style=for-the-badge" alt="Platform" />&nbsp;<img src="https://img.shields.io/badge/Privacy-Zero%20Ads%20%E2%80%A2%20Offline--First-10B981?style=for-the-badge" alt="Zero Ads" />
 
 <br/><br/>
 
